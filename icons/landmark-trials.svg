@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0B1A2E"/>
+  <!-- landmark pin -->
+  <path d="M256 92c-72 0-128 55-128 125 0 92 128 203 128 203s128-111 128-203c0-70-56-125-128-125z"
+        fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round"/>
+  <!-- ECG trace inside the pin -->
+  <polyline points="170,222 214,222 234,184 260,262 282,204 296,222 342,222"
+        fill="none" stroke="#E5484D" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
